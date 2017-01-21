@@ -1,7 +1,7 @@
-## Kristy Fan  
-## Brendan Krimsky  
-## Ted Poatsy  
-## Nick Schwartz  
+### Kristy Fan  
+#### Brendan Krimsky  
+##### Ted Poatsy  
+#### Nick Schwartz  
 
 Helpful Guides:  
 (a) https://docs.unity3d.com/Manual/iphone-GettingStarted.html  
