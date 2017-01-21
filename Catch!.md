@@ -10,4 +10,4 @@ Helpful Guides:
 Game plan:  
 1) Work on making a simple iOS game in Unity (a)  
 2) Use Google SDKs to make it VR (b) (c) (d) (e)  
-3) Repeat with a more complicated game having learned how to get the whole process to work
+3) Repeat with a more complicated game having learned the whole
