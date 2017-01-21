@@ -1,6 +1,6 @@
-### Kristy Fan  
+#### Kristy Fan  
 #### Brendan Krimsky  
-##### Ted Poatsy  
+#### Ted Poatsy  
 #### Nick Schwartz  
 
 Helpful Guides:  
