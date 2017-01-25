@@ -16,3 +16,6 @@ Game plan:
 Here is the tutorial to set up your repository. The skill level is 'Beginner', so it shouldn't be tough to complete. My only concern is that they might 'baby' us too much. I don't think adding the SourceTree is strictly necessary since it's just a GUI.
 https://unity3d.com/learn/tutorials/topics/cloud-build/creating-your-first-source-control-repository
 #### MAKE SURE TO SIGN UP FOR BITBUCKET WITH YOUR BLITZ (@Dartmouth.edu) ACCOUNT
+
+Also, here is an image that shows a nice workflow for our projects. If we do it this way then we can have a working version ready for Gevorg whenever he asks or whenever progress reports are due.
+![Ideal Workflow] (http://nvie.com/img/git-model@2x.png)
